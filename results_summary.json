@@ -1,0 +1,48 @@
+{
+  "raw_shape": [
+    5566,
+    27
+  ],
+  "clean_rows": 5453,
+  "duplicates": 66,
+  "audit": {
+    "Duplicate rows": 66,
+    "Rows with missing values": 1534,
+    "Formatted income": 796,
+    "Failed naive date parses": 639,
+    "Department case/space variants": 923,
+    "Overtime case/space variants": 825,
+    "Travel spelling errors": 341,
+    "Impossible age/distance rows": 47
+  },
+  "classifier": "Balanced Logistic Regression",
+  "threshold": 0.7,
+  "classification": {
+    "Accuracy": 0.8735105407882676,
+    "Precision": 0.6666666666666666,
+    "Recall": 0.6470588235294118,
+    "F1": 0.6567164179104478,
+    "ROC-AUC": 0.8940524349536882
+  },
+  "regressor": "Linear Regression",
+  "regression": {
+    "R2": 0.39514595786028894,
+    "RMSE": 8.070531669702145,
+    "MAE": 6.394265059385885
+  },
+  "support_review_count": 37,
+  "top_classification_features": [
+    "monthly_income",
+    "years_at_company",
+    "years_in_current_role",
+    "overtime",
+    "environment_satisfaction"
+  ],
+  "top_regression_features": [
+    "job_satisfaction",
+    "training_hours_last_year",
+    "work_life_balance",
+    "environment_satisfaction",
+    "remote_work_ratio"
+  ]
+}
