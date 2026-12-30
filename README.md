@@ -14,7 +14,6 @@ Predict whether an employee may leave the organisation (classification) and esti
 - classification_results.csv, regression_results.csv — comparison tables.
 - employee_risk_review.csv — predictions for the same held-out employee group, for the synthetic exercise only.
 - results_summary.json — measured final results.
-- Viva_Notes.txt — explanation and questions for practising the presentation.
 
 ## How to run in VS Code (Windows)
 1. Extract the ZIP. Open the extracted HR_Capstone folder in VS Code.
